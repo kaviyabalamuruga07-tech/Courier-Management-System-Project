@@ -131,10 +131,6 @@ Courier Performance
 
 This provides a visual representation of courier data.
 
-▶️ Project Demo
-
-This repository includes a demo video explaining the project step-by-step.
-
 ✅ Conclusion
 
 The Courier Management System using Salesforce helps to organize courier operations efficiently by managing customers, shipments, delivery agents, and reports in a centralized platform.
